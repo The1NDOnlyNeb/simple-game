@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Trade Route Quiz</title>
+<style>
+  body { font-family: sans-serif; max-width: 600px; margin: auto; }
+  .question { margin-bottom: 15px; }
+  #result { margin-top: 20px; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>Which Trade Route Fits You?</h1>
+<form id="quizForm">
+  <div class="question">
+    <p>1. What kind of places would you like to visit?</p>
+    <label><input type="radio" name="q1" value="A"> Big cities like Chang’an or Samarkand</label><br>
+    <label><input type="radio" name="q1" value="B"> Busy coastal ports like Calicut or Malacca</label><br>
+    <label><input type="radio" name="q1" value="C"> Desert trade hubs like Timbuktu</label>
+  </div>
+
+  <div class="question">
+    <p>2. What travel style fits you best?</p>
+    <label><input type="radio" name="q2" value="A"> Riding caravans with camels across land routes</label><br>
+    <label><input type="radio" name="q2" value="B"> Sailing with monsoon winds on big ships</label><br>
+    <label><input type="radio" name="q2" value="C"> Crossing deserts with camel caravans</label>
+  </div>
+
+  <!-- Add questions 3-9 the same way -->
+  <div class="question">
+    <p>3. What money system would you find useful?</p>
+    <label><input type="radio" name="q3" value="A"> Paper money and credit letters</label><br>
+    <label><input type="radio" name="q3" value="B"> Banking and bills of exchange</label><br>
+    <label><input type="radio" name="q3" value="C"> Salt and gold for trade</label>
+  </div>
+
+  <div class="question">
+    <p>4. What kinds of new ideas interest you?</p>
+    <label><input type="radio" name="q4" value="A"> Gunpowder, paper, and silk weaving</label><br>
+    <label><input type="radio" name="q4" value="B"> Compass, lateen sails, and shipbuilding</label><br>
+    <label><input type="radio" name="q4" value="C"> Mathematics and astronomy from North Africa</label>
+  </div>
+
+  <div class="question">
+    <p>5. What goods do you want to bring home?</p>
+    <label><input type="radio" name="q5" value="A"> Silk, porcelain, spices</label><br>
+    <label><input type="radio" name="q5" value="B"> Pepper, textiles, ivory</label><br>
+    <label><input type="radio" name="q5" value="C"> Gold, salt, slaves</label>
+  </div>
+
+  <div class="question">
+    <p>6. Which religion or belief system would you explore?</p>
+    <label><input type="radio" name="q6" value="A"> Buddhism or Islam</label><br>
+    <label><input type="radio" name="q6" value="B"> Islam, Hinduism, or Christianity</label><br>
+    <label><input type="radio" name="q6" value="C"> Islam spreading into West Africa</label>
+  </div>
+
+  <div class="question">
+    <p>7. What biological factors would you face?</p>
+    <label><input type="radio" name="q7" value="A"> Silk Road diseases like the plague</label><br>
+    <label><input type="radio" name="q7" value="B"> New crops like bananas and citrus</label><br>
+    <label><input type="radio" name="q7" value="C"> Desert foods like dates and millet</label>
+  </div>
+
+  <div class="question">
+    <p>8. What merchants might you meet?</p>
+    <label><input type="radio" name="q8" value="A"> Persian and Central Asian merchants</label><br>
+    <label><input type="radio" name="q8" value="B"> Muslim or Chinese merchant diasporas</label><br>
+    <label><input type="radio" name="q8" value="C"> Arab-Berber traders</label>
+  </div>
+
+  <div class="question">
+    <p>9. Which famous traveler would inspire you?</p>
+    <label><input type="radio" name="q9" value="A"> Marco Polo</label><br>
+    <label><input type="radio" name="q9" value="B"> Ibn Battuta on his Indian Ocean trips</label><br>
+    <label><input type="radio" name="q9" value="C"> Ibn Battuta in Mali</label>
+  </div>
+
+  <button type="button" onclick="calculateResult()">See Your Trade Route</button>
+</form>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
